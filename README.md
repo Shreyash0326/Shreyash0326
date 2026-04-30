@@ -28,7 +28,7 @@ To become a proficient developer and gain an opportunity where I can work on rea
 
 ## 🤝 Connect with Me
 
-* GitHub: https://github.com/your-username
-* Email: [your-email@example.com](mailto:your-email@example.com)
+* GitHub: https://github.com/Shreyash0326
+* Email: shreyash32005@gmail.com
 
 ---
